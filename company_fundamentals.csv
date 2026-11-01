@@ -1,0 +1,16 @@
+ticker,company_name,sector,industry,market_cap_usd,forward_pe,price_to_book,profit_margins_pct,beta,fifty_two_week_high_usd,fifty_two_week_low_usd
+NVDA,NVIDIA Corporation,Technology,Semiconductors,5703328071680,15.048793,24.906887,63.663000000000004,2.217,237.87,164.27
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,3818772758528,21.750864,8.633846,40.305,1.108,553.72,349.2
+AAPL,Apple Inc.,Technology,Consumer Electronics,4859306180608,34.7456,45.23939,27.618998,1.085,345.34,243.42
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,4197069094912,22.77007,6.7427692,54.771,1.225,408.61,235.84
+AMZN,Amazon.com Inc.,Consumer Cyclical,Internet Retail,2706609537024,23.953506,4.905192,17.44,1.443,287.2,196.0
+META,Meta Platforms Inc.,Communication Services,Internet Content & Information,1858558623744,20.900747,7.11627,29.834998000000002,1.243,779.82,520.26
+TSLA,Tesla Inc.,Consumer Cyclical,Auto Manufacturers,1466723729408,171.68977,16.884064,3.671,1.845,498.83,297.38
+AMD,Advanced Micro Devices Inc.,Technology,Semiconductors,1031952793600,40.578266,15.346556,15.577,2.476,645.4599,163.14
+AVGO,Broadcom Inc.,Technology,Semiconductors,1695211454464,18.32277,17.006033,42.943999999999996,1.457,495.0,289.96
+ORCL,Oracle Corporation,Technology,Software - Infrastructure,427380998144,12.819637,10.81135,26.36,1.732,322.54,114.5
+INTC,Intel Corporation,Technology,Semiconductors,644587651072,59.13447,7.0245986,-19.794,2.231,142.35,32.89
+CRM,Salesforce Inc.,Technology,Software - Application,192763068416,14.632586,5.0227313,21.990000000000002,1.202,269.11,146.32
+PLTR,Palantir Technologies Inc.,Technology,Software - Infrastructure,456376811520,81.75455,46.685104,49.005002,1.621,207.52,106.37
+QCOM,QUALCOMM Incorporated,Technology,Semiconductors,199171915776,18.275167,7.1265335,21.013,1.679,259.92,121.99
+ASML,ASML Holding N.V.,Technology,Semiconductor Equipment & Materials,717156974592,31.864588,1611.6752,30.114,1.363,1999.96,935.41
