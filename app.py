@@ -33,9 +33,9 @@ metrics = bundle["metrics"]
 st.title("Layoff Stock Reaction Predictor")
 st.caption("Educational demo using 2026 tech layoff data. Not financial advice.")
 st.sidebar.header("Held-out test set")
-st.sidebar.metric("RMSE", f"{metrics['rmse']:.2f} points")
+st.sidebar.metric("MSE", f"{metrics['mse']:.2f}")
 st.sidebar.metric("R-Squared", f"{metrics['r2']:.3f}")
-st.sidebar.metric("Baseline RMSE (average)", f"{metrics['baseline_rmse']:.2f} points")
+st.sidebar.metric("Baseline MSE (average)", f"{metrics['baseline_mse']:.2f}")
 st.sidebar.caption(f"Test rows: {metrics['test_rows']}")
 
 
